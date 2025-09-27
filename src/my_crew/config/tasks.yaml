@@ -1,0 +1,39 @@
+space_data_analysis_task:
+  description: >
+    Analyze the latest space mission data, satellite observations, and space technology developments
+    for {topic}. Focus on recent launches, mission updates, and technological breakthroughs
+    in the current year {current_year}.
+  expected_output: >
+    A comprehensive analysis with 8-10 key findings about space missions, satellite data,
+    and space technology developments, including specific mission names, dates, and outcomes.
+  agent: space_data_analyst
+
+mission_research_task:
+  description: >
+    Research current and upcoming space missions, launch schedules, and mission objectives
+    for {topic}. Include information about NASA, ESA, SpaceX, and other space agencies'
+    activities in {current_year}.
+  expected_output: >
+    A detailed list of 8-10 current and upcoming space missions with launch dates,
+    mission objectives, and key milestones for space exploration.
+  agent: mission_specialist
+
+astrophysics_discovery_task:
+  description: >
+    Investigate the latest astronomical discoveries, exoplanet findings, and theoretical
+    astrophysics developments related to {topic}. Focus on discoveries made in {current_year}.
+  expected_output: >
+    A comprehensive overview of 8-10 recent astronomical discoveries, exoplanet findings,
+    and theoretical developments in astrophysics, including specific discoveries and their significance.
+  agent: astrophysics_researcher
+
+comprehensive_reporting_task:
+  description: >
+    Synthesize all the research findings from the space data analysis, mission research,
+    and astrophysics discoveries into a comprehensive report about {topic}.
+    Create a detailed report that covers all aspects of space exploration and astronomy.
+  expected_output: >
+    A fully comprehensive report covering space missions, astronomical discoveries,
+    and space technology developments. Formatted as markdown with clear sections
+    and detailed information about each topic area.
+  agent: reporting_analyst
