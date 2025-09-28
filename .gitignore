@@ -174,9 +174,11 @@ crew_cache/
 !README.md
 
 # API keys and secrets
+.env
 .env.local
 .env.production
 secrets.json
+config.json
 
 # OS generated files
 .DS_Store

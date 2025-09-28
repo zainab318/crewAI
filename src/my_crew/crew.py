@@ -32,10 +32,10 @@ class MyCrew():
     # https://docs.crewai.com/concepts/agents#agent-tools
     @agent
     def space_data_analyst(self) -> Agent:
-        # Configure Gemini LLM for this agent
+        # Configure OpenAI LLM for this agent
         llm = LLM(
-            model="gemini/gemini-2.0-flash-001",
-            api_key=os.getenv("GEMINI_API_KEY", "AIzaSyBG02M3rzh7rkk7oj4BQPOh3yqTQYw1mvg")
+            model="gpt-4o",
+            api_key=os.getenv("OPENAI_API_KEY")
         )
         return Agent(
             config=self.agents_config['space_data_analyst'], # type: ignore[index]
@@ -46,10 +46,10 @@ class MyCrew():
 
     @agent
     def mission_specialist(self) -> Agent:
-        # Configure Gemini LLM for this agent
+        # Configure OpenAI LLM for this agent
         llm = LLM(
-            model="gemini/gemini-2.0-flash-001",
-            api_key=os.getenv("GEMINI_API_KEY", "AIzaSyBG02M3rzh7rkk7oj4BQPOh3yqTQYw1mvg")
+            model="gpt-4o",
+            api_key=os.getenv("OPENAI_API_KEY")
         )
         return Agent(
             config=self.agents_config['mission_specialist'], # type: ignore[index]
@@ -60,10 +60,10 @@ class MyCrew():
 
     @agent
     def astrophysics_researcher(self) -> Agent:
-        # Configure Gemini LLM for this agent
+        # Configure OpenAI LLM for this agent
         llm = LLM(
-            model="gemini/gemini-2.0-flash-001",
-            api_key=os.getenv("GEMINI_API_KEY", "AIzaSyBG02M3rzh7rkk7oj4BQPOh3yqTQYw1mvg")
+            model="gpt-4o",
+            api_key=os.getenv("OPENAI_API_KEY")
         )
         return Agent(
             config=self.agents_config['astrophysics_researcher'], # type: ignore[index]
@@ -74,10 +74,10 @@ class MyCrew():
 
     @agent
     def reporting_analyst(self) -> Agent:
-        # Configure Gemini LLM for this agent
+        # Configure OpenAI LLM for this agent
         llm = LLM(
-            model="gemini/gemini-2.0-flash-001",
-            api_key=os.getenv("GEMINI_API_KEY", "AIzaSyBG02M3rzh7rkk7oj4BQPOh3yqTQYw1mvg")
+            model="gpt-4o",
+            api_key=os.getenv("OPENAI_API_KEY")
         )
         return Agent(
             config=self.agents_config['reporting_analyst'], # type: ignore[index]
@@ -120,10 +120,10 @@ class MyCrew():
         # To learn how to add knowledge sources to your crew, check out the documentation:
         # https://docs.crewai.com/concepts/knowledge#what-is-knowledge
 
-        # Configure Gemini LLM using environment variables
+        # Configure OpenAI LLM using environment variables
         llm = LLM(
-            model="gemini/gemini-2.0-flash-001",
-            api_key=os.getenv("GEMINI_API_KEY", "AIzaSyBG02M3rzh7rkk7oj4BQPOh3yqTQYw1mvg")
+            model="gpt-4o",
+            api_key=os.getenv("OPENAI_API_KEY")
         )
 
         return Crew(
@@ -131,6 +131,6 @@ class MyCrew():
             tasks=self.tasks, # Automatically created by the @task decorator
             process=Process.sequential,
             verbose=True,
-            llm=llm,  # Use Gemini LLM
+            llm=llm,  # Use OpenAI LLM
             # process=Process.hierarchical, # In case you wanna use that instead https://docs.crewai.com/how-to/Hierarchical/
         )
